@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* wrapper controls full page */
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* center content */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+    margin: auto; /* centers perfectly */
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+#num1, #num2 {
+    padding: 10px;
+    margin: 8px 0;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+button {
+    padding: 10px;
+    width: 100%;
+    margin-top: 15px;
+    background-color: rgb(148, 187, 210);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(89, 156, 201);
+}
+
+.result-box {
+    margin-top: 20px;
+    text-align: left;
+}
+
+#result {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+}
+
+/* footer styling */
+/* footer always at bottom */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #f5f5f5;
+    font-size: 14px;
+    margin-top: auto; /* pushes footer to bottom */
+}
+
+footer p {
+    margin: 0;
+}
